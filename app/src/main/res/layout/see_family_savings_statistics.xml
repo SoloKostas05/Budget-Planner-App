@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNavigation"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:layout_weight="0.8"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="7.5"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="2"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Balance"
+                    android:textColor="#8F53F8"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/leaguespartan_bold"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/rounded_card_purple"
+                    android:gravity="center"  android:orientation="horizontal"
+                    android:padding="15dp">
+
+                    <TextView
+                        android:id="@+id/tvBalance"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/leaguespartan_bold"
+                        android:text="0,00€"
+                        android:textColor="#FFFFFF"
+                        android:textSize="25sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="5.5"
+                android:orientation="vertical"
+                android:paddingBottom="5dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="5dp"
+                    android:text="Family Savings Statistics"
+                    android:textColor="#8F53F8"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/leaguespartan_bold"
+                    />
+
+                <com.github.mikephil.charting.charts.BarChart
+                    android:id="@+id/barChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginBottom="5dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Details"
+                    android:textColor="#8F53F8"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/leaguespartan_bold"
+                    />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvHistory"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="1" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:weightSum="5"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:gravity="center"
+        android:layout_marginBottom="0dp">
+
+        <ImageButton
+            android:id="@+id/navMe"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corner_lila"
+            android:src="@drawable/personal"
+            android:scaleType="fitCenter"
+            android:padding="7dp"
+            app:tint="#8C52FF"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            tools:ignore="ContentDescription"
+            android:contentDescription="Me" />
+
+        <ImageButton
+            android:id="@+id/navFamily"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corner_white"
+            android:src="@drawable/family"
+            android:scaleType="fitCenter"
+            android:padding="7dp"
+            app:tint="#8C52FF"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            tools:ignore="ContentDescription"
+            android:contentDescription="Family"/>
+
+        <ImageButton
+            android:id="@+id/navAdd"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corner_lila"
+            android:src="@drawable/plus"
+            android:scaleType="fitCenter"
+            android:padding="7dp"
+            app:tint="#8C52FF"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            tools:ignore="ContentDescription"
+            android:contentDescription="Plus"/>
+
+        <ImageButton
+            android:id="@+id/navProtector"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corner_lila"
+            android:src="@drawable/protector"
+            android:scaleType="fitCenter"
+            android:padding="7dp"
+            app:tint="#8C52FF"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            tools:ignore="ContentDescription"
+            android:contentDescription="Protector"/>
+
+        <ImageButton
+            android:id="@+id/navNotifications"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corner_lila"
+            android:src="@drawable/invites"
+            android:scaleType="fitCenter"
+            android:padding="7dp"
+            app:tint="#8C52FF"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            tools:ignore="ContentDescription"
+            android:contentDescription="Invites"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

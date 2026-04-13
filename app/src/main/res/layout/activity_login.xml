@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/login_background"
+    tools:context=".login">
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@raw/elephant"
+            app:tint="#8c52ff"/>
+        <EditText
+            android:id="@+id/getUsername"
+            android:layout_marginHorizontal="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/edittext_rounded_outline"
+            android:fontFamily="@font/leaguespartan_bold"
+            android:hint="Username"
+            android:gravity="center"
+            android:inputType="text"
+            android:textColor="#8C52FF"
+            android:textColorHint="#8E8E8E"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/getPassword"
+            android:layout_marginHorizontal="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/edittext_rounded_outline"
+            android:fontFamily="@font/leaguespartan_bold"
+            android:hint="Password"
+            android:gravity="center"
+            android:inputType="text"
+            android:textColor="#8C52FF"
+            android:textColorHint="#8E8E8E"
+            android:textSize="25sp"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_marginHorizontal="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#8C52FF"
+            android:fontFamily="@font/leaguespartan_bold"
+            android:text="Log in"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            app:cornerRadius="30dp" />
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_marginHorizontal="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#8C52FF"
+            android:fontFamily="@font/leaguespartan_bold"
+            android:text="Register"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            app:cornerRadius="30dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
